@@ -99,7 +99,7 @@ lake_means <- numeric(length(phosphorus))
 for (i in 1:length(phosphorus)) {
   mean_value <- mean(phosphorus[[i]])
   lake_means[i] <- mean_value
-  cat(paste0("Lake", i, " mean phosphorus = ", (mean_value), μg/L\n"))
+  cat(paste0("Lake", i, " mean phosphorus = ", mean_value, " μg/L\n"))
 }
 #i is each of the lakes
 
